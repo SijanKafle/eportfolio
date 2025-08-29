@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>JavaScript — Portfolio</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+
+<body>
+  <header class="nav-wrap">
+    <a class="brand" href="index.html"><span class="brand-mark">&lt;/&gt;</span> Portfolio</a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="fullstack.html">Full-Stack</a>
+      <a class="nav-link" href="html.html">HTML</a>
+      <a class="nav-link" href="css.html">CSS</a>
+      <a class="nav-link" href="bs.html">Bootstrap</a>
+      <a class="nav-link active" href="js.html">JavaScript</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1 class="page-title neon-title">JavaScript: Interactivity</h1>
+    <p class="lead">JavaScript adds behavior and state to otherwise static pages. Keep logic modular, accessible, and
+      progressively enhanced.</p>
+
+    <div class="grid-2">
+      <article class="card neon">
+        <h2>Live Demo: Counter</h2>
+        <div class="demo" data-demo="counter">
+          <div class="counter" role="group" aria-label="Counter">
+            <button class="btn btn-ghost" data-dec>-</button>
+            <output class="count" aria-live="polite">0</output>
+            <button class="btn btn-primary glow" data-inc>+</button>
+          </div>
+          <button class="btn" data-reset>Reset</button>
+        </div>
+      </article>
+
+      <article class="card neon">
+        <h2>Principles</h2>
+        <ul class="bullets">
+          <li>Unobtrusive scripts that enhance HTML</li>
+          <li>ARIA live regions for dynamic content</li>
+          <li>Events, state, and pure functions</li>
+        </ul>
+      </article>
+    </div>
+
+    <section class="code-set">
+      <h2>Snippet</h2>
+      <div class="snippet">
+        <div class="snippet-head">counter.js <button class="copy" data-copy>Copy</button></div>
+        <pre><code class="language-js">let value = 0;
+const out = document.querySelector('.count');
+function render(){ out.textContent = value; }
+document.querySelector('[data-inc]').onclick = () => { value++; render(); };
+document.querySelector('[data-dec]').onclick = () => { value--; render(); };
+document.querySelector('[data-reset]').onclick = () => { value = 0; render(); };
+render();
+</code></pre>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Sijan Kafle</p>
+  </footer>
+  <script src="assets/script.js" defer></script>
+</body>
+
+</html>

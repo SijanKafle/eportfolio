@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Home — Full Stack Developer</title>
+  <link rel="preload" as="image" href="assets/me.jpg" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header class="nav-wrap">
+    <a class="brand" href="index.html"><span class="brand-mark">&lt;/&gt;</span> Portfolio</a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a class="nav-link active" href="index.html">Home</a>
+      <a class="nav-link" href="fullstack.html">Full-Stack</a>
+      <a class="nav-link" href="html.html">HTML</a>
+      <a class="nav-link" href="css.html">CSS</a>
+      <a class="nav-link" href="bs.html">Bootstrap</a>
+      <a class="nav-link" href="js.html">JavaScript</a>
+    </nav>
+  </header>
+
+  <main class="hero">
+    <div class="hero-media">
+      <img src="assets/me.jpg" alt="Portrait" class="hero-photo" />
+    </div>
+    <div class="hero-copy">
+      <h1 class="neon-title">Sijan Kafle</h1>
+      <p class="subtitle">Full Stack Developer</p>
+      <p class="intro">
+        Welcome! I design and build performant, accessible web apps with modern
+        stacks. Explore my work and hands-on examples across the sections below.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary glow" href="fullstack.html">View Skills</a>
+        <a class="btn btn-ghost" href="#sections">Explore Sections</a>
+      </div>
+    </div>
+  </main>
+
+  <section id="sections" class="grid-cards">
+    <a class="card neon" href="fullstack.html">
+      <h3>Full-Stack</h3>
+      <p>Architecture, APIs, data and deployment with clean, testable code.</p>
+    </a>
+    <a class="card neon" href="html.html">
+      <h3>HTML</h3>
+      <p>Semantic, accessible structure to power robust user experiences.</p>
+    </a>
+    <a class="card neon" href="css.html">
+      <h3>CSS</h3>
+      <p>Responsive layouts, modern gradients and subtle neon effects.</p>
+    </a>
+    <a class="card neon" href="bs.html">
+      <h3>Bootstrap</h3>
+      <p>Rapid prototypes with Bootstrap components and utilities.</p>
+    </a>
+    <a class="card neon" href="js.html">
+      <h3>JavaScript</h3>
+      <p>Interactive UI, state management and reusable components.</p>
+    </a>
+  </section>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Sijan Kafle • Full Stack Developer</p>
+  </footer>
+
+  <script src="assets/script.js" defer></script>
+</body>
+</html>

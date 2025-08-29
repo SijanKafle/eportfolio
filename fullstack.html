@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Full-Stack — Portfolio</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+
+<body>
+  <header class="nav-wrap">
+    <a class="brand" href="index.html"><span class="brand-mark">&lt;/&gt;</span> Portfolio</a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link active" href="fullstack.html">Full-Stack</a>
+      <a class="nav-link" href="html.html">HTML</a>
+      <a class="nav-link" href="css.html">CSS</a>
+      <a class="nav-link" href="bs.html">Bootstrap</a>
+      <a class="nav-link" href="js.html">JavaScript</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1 class="page-title neon-title">Full-Stack Development</h1>
+    <p class="lead">
+      Full‑stack development spans the browser, server and database. I prioritize
+      clear contracts between layers (typed APIs), secure auth, efficient data access
+      and CI/CD for reliable releases.
+    </p>
+
+    <div class="grid-2">
+      <article class="card neon">
+        <h2>Concepts</h2>
+        <ul class="bullets">
+          <li>REST/JSON APIs with versioned routes and validation</li>
+          <li>Auth with JWT, role-based access and refresh token rotation</li>
+          <li>SQL/NoSQL data modeling, indexing and caching</li>
+          <li>Automated tests, linting, and zero-downtime deploys</li>
+        </ul>
+      </article>
+
+      <article class="card neon">
+        <h2>Live Demo: API Echo</h2>
+        <p>A simulated request/response cycle with latency and JSON payloads.</p>
+        <div class="demo" data-demo="echo">
+          <label class="field">
+            <span>Message</span>
+            <input type="text" placeholder="Hello API" value="Hello API" />
+          </label>
+          <button class="btn btn-primary glow">Send</button>
+          <pre class="output" aria-live="polite">{}</pre>
+        </div>
+      </article>
+    </div>
+
+    <section class="code-set">
+      <h2>Code Snippets</h2>
+      <div class="snippet">
+        <div class="snippet-head">server.js <button class="copy" data-copy>Copy</button></div>
+        <pre><code class="language-js">// Node/Express example
+import express from 'express';
+const app = express();
+app.use(express.json());
+app.post('/api/echo', (req, res) => {
+  res.json({ ok: true, echo: req.body.message, ts: Date.now() });
+});
+app.listen(3000);
+</code></pre>
+      </div>
+      <div class="snippet">
+        <div class="snippet-head">schema.sql <button class="copy" data-copy>Copy</button></div>
+        <pre><code class="language-sql">-- Example table and index
+CREATE TABLE messages (
+  id SERIAL PRIMARY KEY,
+  body TEXT NOT NULL,
+  created_at TIMESTAMP DEFAULT NOW()
+);
+CREATE INDEX messages_created_idx ON messages(created_at);
+</code></pre>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Sijan Kafle</p>
+  </footer>
+  <script src="assets/script.js" defer></script>
+</body>
+
+</html>

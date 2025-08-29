@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HTML — Portfolio</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header class="nav-wrap">
+    <a class="brand" href="index.html"><span class="brand-mark">&lt;/&gt;</span> Portfolio</a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="fullstack.html">Full-Stack</a>
+      <a class="nav-link active" href="html.html">HTML</a>
+      <a class="nav-link" href="css.html">CSS</a>
+      <a class="nav-link" href="bs.html">Bootstrap</a>
+      <a class="nav-link" href="js.html">JavaScript</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1 class="page-title neon-title">HTML: Semantics & Accessibility</h1>
+    <p class="lead">HTML provides meaning and structure. Using semantic tags improves accessibility, SEO, and maintainability.</p>
+
+    <div class="grid-2">
+      <article class="card neon">
+        <h2>Live Demo: Semantic Article</h2>
+        <div class="demo" data-demo="semantic">
+          <article>
+            <header>
+              <h3>Why Semantics Matter</h3>
+              <p class="muted">By Sijan • <time datetime="2025-07-25"></time></p>
+            </header>
+            <figure>
+              <img src="assets/cup.jpg" alt="Author avatar" class="avatar" />
+              <figcaption>Creepy cup.</figcaption>
+            </figure>
+            <p>Assistive tech can navigate this structure efficiently.</p>
+            <footer>
+              <button class="btn btn-ghost glow" data-highlight>Highlight Landmarks</button>
+            </footer>
+          </article>
+        </div>
+      </article>
+
+      <article class="card neon">
+        <h2>Key Elements</h2>
+        <ul class="bullets">
+          <li>&lt;header&gt;, &lt;main&gt;, &lt;article&gt;, &lt;section&gt;, &lt;nav&gt;</li>
+          <li>Accessible names/roles, alt text, and landmark navigation</li>
+          <li>Forms with labels, inputs, and proper states</li>
+        </ul>
+      </article>
+    </div>
+
+    <section class="code-set">
+      <h2>Code Snippet</h2>
+      <div class="snippet">
+        <div class="snippet-head">semantic.html <button class="copy" data-copy>Copy</button></div>
+        <pre><code class="language-html">&lt;article&gt;
+  &lt;header&gt;
+    &lt;h3&gt;Title&lt;/h3&gt;
+    &lt;p class="muted"&gt;by You&lt;/p&gt;
+  &lt;/header&gt;
+  &lt;p&gt;Content...&lt;/p&gt;
+  &lt;footer&gt;© You&lt;/footer&gt;
+&lt;/article&gt;
+</code></pre>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><p>© <span id="year"></span> Sijan Kafle</p></footer>
+  <script src="assets/script.js" defer></script>
+</body>
+</html>
